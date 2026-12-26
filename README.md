@@ -1,8 +1,10 @@
 # iOS 6 Icons
 
-Welcome to my iOS 6 Icon collection! A resource for reference and setup makers!
+Welcome to my iOS 6 Icon collection! A great resource for reference and setup makers!
 
 These icons are all in original resolution and .png. All the icons have no changes to the original. No weird-looking recreations. There are also icons already cropped and ready to use for your convenience.
+
+To download an image, click the three dots and click “Download”. Please upload the shortcut icon from the Files app, as Photos will reduce the quality.
 
 There’s also first party Redditor-made icons for apps that didn’t exist then, like Fitness. I have also created a folder in Apple icons containing internal app icons. They have a huge variety, so feel free to use them for whatever you want.
 
